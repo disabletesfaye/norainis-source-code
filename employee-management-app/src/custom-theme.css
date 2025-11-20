@@ -1,0 +1,148 @@
+:root {
+  --color-primary: #E8AA42;
+  /* Orange */
+  --color-highlight: #FF7F11;
+  /* Deeper orange */
+  --color-bg: #fef8f4;
+  /* Soft warm background */
+  --color-muted: #6b7280;
+  /* Neutral gray */
+}
+
+@layer components {
+  .custom-sidebar-link {
+    @apply text-white font-semibold hover:text-[var(--color-highlight)];
+  }
+
+  .custom-navbar {
+    @apply bg-[var(--color-primary)] text-white px-4 py-2 shadow-md;
+  }
+
+  .summary-card {
+    @apply bg-white shadow rounded p-4 text-center;
+  }
+
+  .summary-card-title {
+    @apply text-sm text-gray-500;
+  }
+
+  .summary-card-value {
+    @apply text-xl font-bold text-[var(--color-highlight)];
+  }
+
+  /* Text Utilities */
+  .text-primary {
+    @apply text-[var(--color-primary)];
+  }
+
+  .text-highlight {
+    @apply text-[var(--color-highlight)];
+  }
+
+  .text-muted {
+    @apply text-[var(--color-muted)];
+  }
+
+  /* Background Utilities */
+  .bg-primary {
+    @apply bg-[var(--color-primary)] text-white;
+  }
+
+  .bg-highlight {
+    @apply bg-[var(--color-highlight)] text-white;
+  }
+
+  .bg-soft {
+    @apply bg-[var(--color-bg)];
+  }
+
+  /* Border Utilities */
+  .border-primary {
+    @apply border-[var(--color-primary)];
+  }
+
+  .border-highlight {
+    @apply border-[var(--color-highlight)];
+  }
+
+  /* Buttons */
+  .btn-primary {
+    @apply bg-[var(--color-primary)] text-white px-4 py-2 rounded hover:bg-[#d8983c] transition;
+  }
+
+  .btn-highlight {
+    @apply bg-[var(--color-highlight)] text-white px-4 py-2 rounded hover:bg-[#e86f00] transition;
+  }
+
+  .btn-outline-primary {
+    @apply border border-[var(--color-primary)] text-[var(--color-primary)] px-4 py-2 rounded hover:bg-[var(--color-primary)] hover:text-white transition;
+  }
+
+  .btn-outline-highlight {
+    @apply border border-[var(--color-highlight)] text-[var(--color-highlight)] px-4 py-2 rounded hover:bg-[var(--color-highlight)] hover:text-white transition;
+  }
+
+  /* Cards */
+  .card {
+    @apply bg-white shadow rounded p-4;
+  }
+
+  /* Headings */
+  .section-title {
+    @apply text-xl font-semibold text-[var(--color-primary)] mb-2;
+  }
+
+  .page-title {
+    @apply text-2xl font-bold text-[var(--color-primary)] mb-4;
+  }
+
+  /* Input */
+  .input {
+    @apply border border-gray-300 px-4 py-2 rounded focus:ring-2 focus:ring-[var(--color-primary)] focus:outline-none;
+  }
+
+  /* Table Header */
+  .table-header {
+    @apply bg-[var(--color-primary)] text-white;
+  }
+
+  .btn-highlight {
+    @apply bg-[var(--color-highlight)] text-white px-4 py-2 rounded hover:bg-[#cf942d] transition;
+  }
+
+  .btn-outline-primary {
+    @apply border border-[var(--color-primary)] text-[var(--color-primary)] px-3 py-1 rounded hover:bg-[var(--color-primary)] hover:text-white transition;
+  }
+
+  .btn-outline-danger {
+    @apply border border-red-500 text-red-500 px-3 py-1 rounded hover:bg-red-500 hover:text-white transition;
+  }
+
+  .btn-danger {
+    @apply bg-red-600 text-white px-4 py-2 rounded hover:bg-red-700 transition;
+  }
+
+  .table-header {
+    @apply bg-[var(--color-primary)] text-white;
+  }
+
+  .page-title {
+    @apply text-2xl font-bold text-[var(--color-primary)];
+  }
+
+  .bg-soft {
+    @apply bg-[var(--color-bg)];
+  }
+
+  .btn-highlight {
+    @apply bg-[var(--color-highlight)] text-white px-6 py-2 rounded-lg hover:bg-[#cf942d] transition;
+  }
+
+  .btn-outline-highlight {
+    @apply border border-[var(--color-highlight)] text-[var(--color-highlight)] px-6 py-2 rounded-lg hover:bg-[var(--color-highlight)] hover:text-white transition;
+  }
+
+  .text-highlight {
+    @apply text-[var(--color-highlight)];
+  }
+}
